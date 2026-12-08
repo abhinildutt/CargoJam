@@ -8,7 +8,7 @@ Written 7 Dec 2026 after a test pass on `main` (ad71c3f). The store text is in [
 |---|---|
 | Compile Core, Meta and Game (editor and iOS player defines) | Pass |
 | Unit tests (`tools/check/check.py`) | 261 passed, 0 failed |
-| Level grading (`tools/levelgen grade`) | 99 of 100 in band. **Level 100 fails** (see below) |
+| Level grading (`tools/levelgen grade`) | 100 of 100 in band (level 100 re-generated for build 2, see below) |
 | Unity iOS build, then Xcode build for the Simulator | Pass, with no compile errors |
 | Fresh install on the iPhone 17 Pro Simulator (iOS 26.5) | Title → home → Level 1 tutorial → win (+40 coins) → Level 2 |
 | Level 43 (frost, straps, bollards, mystery), Undo, Pause | Work |
@@ -23,13 +23,11 @@ Not covered by the Simulator: real-device frame rate, haptics, sound on the phon
 release runtime. Unity ships only a development runtime for the Simulator, so the dev-only
 **Levels** button always shows there. Check on TestFlight that it is gone (step 5).
 
-### Level 100 is harder than its band
+### Level 100
 
-The thoughtful bot fails it 81% of the time, against a HARD band of 25–74% (target 66%).
-Regenerating with the default seed gives the same board, so the generator also flags it. It is
-solvable (the solver proves it), and it is the final level, so shipping it is defensible. If you
-want it in band, try another seed for that level (`--levels 100 --seed N`) and keep a board whose
-smart fail lands near 0.66.
+It used to grade outside its band (the thoughtful bot failed it 81% of the time against a HARD band
+of 25–74%). Since build 2 it is generated with search seed 6 (`SeedOverrides` in
+`tools/levelgen/Program.cs`) and grades 69% against a 66% target; all 100 levels pass `grade`.
 
 ## Before submitting
 

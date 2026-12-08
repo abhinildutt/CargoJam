@@ -15,7 +15,8 @@ $DOTNET run --project tools/levelgen -c Release -- explore --levels 40   # bot f
 $DOTNET run --project tools/levelgen -c Release -- play --level 7 --moves "a0 c0"   # play a level as text, one call at a time
 ```
 
-Options: `--seed N` (default 20261026) and `--out DIR`. A full run takes about 20 s on a 10-core Mac. New level files need a Unity `.meta` (copy `level_001.json.meta` with a fresh guid).
+Options: `--seed N` (default 20261026) and `--out DIR`. With the default seed, a few levels use their own search seed
+(`SeedOverrides` in `Program.cs`) because the default one lands outside their band: L100 uses seed 6. A full run takes about 20 s on a 10-core Mac. New level files need a Unity `.meta` (copy `level_001.json.meta` with a fresh guid).
 
 ## How it works
 

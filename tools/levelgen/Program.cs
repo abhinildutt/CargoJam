@@ -20,6 +20,14 @@ namespace CargoJam.LevelGen
     static class Program
     {
         const int DefaultSeed = 20261026;
+        /// <summary>
+        /// Levels whose default-seed board lands outside its band, with the search seed that lands inside it.
+        /// Used only with the default seed, so --seed N still explores freely.
+        /// </summary>
+        static readonly Dictionary<int, int> SeedOverrides = new Dictionary<int, int>
+        {
+            [100] = 6, // the default seed's board failed the thoughtful bot 81% of the time (band 25-74%)
+        };
         const int SearchRuns = 60;
         const int ConfirmRuns = 300;
         const int GradeRuns = 1000;
@@ -83,7 +91,7 @@ namespace CargoJam.LevelGen
             var watch = Stopwatch.StartNew();
             int count = o.Last - o.First + 1;
             var results = new Result[count];
-            Parallel.For(0, count, i => results[i] = MakeLevel(o.First + i, o.Seed));
+            Parallel.For(0, count, i => results[i] = MakeLevel(o.First + i, SeedFor(o.First + i, o.Seed)));
 
             bool ok = true;
             foreach (var r in results)
@@ -98,6 +106,9 @@ namespace CargoJam.LevelGen
             Console.WriteLine($"{(o.DryRun ? "dry run, nothing written" : "wrote " + o.Out)} in {watch.Elapsed.TotalSeconds:0.0}s");
             return ok ? 0 : 1;
         }
+
+        static int SeedFor(int id, int seed) =>
+            seed == DefaultSeed && SeedOverrides.TryGetValue(id, out var s) ? s : seed;
 
         static Result MakeLevel(int id, int seed)
         {

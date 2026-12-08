@@ -3,25 +3,25 @@
   "hard": true,
   "holdingSlots": 2,
   "truckCapacity": 3,
-  "trucks": "YGRYPBROBYORPG",
+  "trucks": "BPROYPBGYGYOBR",
   "rows": [
-    "P#YBR#R",
-    "PGR.YGB",
-    "BYYGPBO",
-    "YR#R#RB",
-    "YO#P#PB",
-    "O.#Y#OY",
-    "R##R##R",
-    "YOPGGGO"
+    "OGPBYBP",
+    "PBBYYBB",
+    "RP#P#RB",
+    "RO#Y#OO",
+    "P##O##Y",
+    "YO#Y#GY",
+    "#G#R#G#",
+    "RYBRGGB"
   ],
   "frost": [
-    { "x": 6, "y": 0, "layers": 7 },
-    { "x": 4, "y": 1, "layers": 4 },
-    { "x": 0, "y": 4, "layers": 5 },
-    { "x": 3, "y": 5, "layers": 6 }
+    { "x": 3, "y": 0, "layers": 7 },
+    { "x": 3, "y": 1, "layers": 6 },
+    { "x": 6, "y": 1, "layers": 4 },
+    { "x": 4, "y": 7, "layers": 3 }
   ],
   "express": [
-    { "x": 3, "y": 0, "taps": 5 },
-    { "x": 2, "y": 2, "taps": 4 }
+    { "x": 4, "y": 0, "taps": 4 },
+    { "x": 0, "y": 1, "taps": 7 }
   ]
 }
