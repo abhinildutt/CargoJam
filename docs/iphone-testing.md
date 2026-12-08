@@ -17,7 +17,8 @@ No phone at hand? See [ios-simulator.md](ios-simulator.md) to run it in the iOS 
 
 1. Unity → File → Build Profiles → **iOS** → *Switch Platform* (the first switch reimports for a while).
 2. Tick **Development Build** to get the home screen's *Levels* button; leave it off to see what players see.
-3. *Build*, into a folder outside the repo (e.g. `~/Desktop/CargoJam-iOS`).
+3. *Build*, into `builds/ios` at the top of the repo (git ignores `builds/`; never build inside the
+   Unity project folder `CargoJam/CargoJam`).
 4. Open `Unity-iPhone.xcodeproj`. Select the **Unity-iPhone** target → *Signing & Capabilities* →
    tick *Automatically manage signing*, pick your Team. If the bundle id `com.abhinildutt.cargojam`
    is refused, change it to anything unique.

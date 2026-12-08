@@ -69,8 +69,9 @@ to **Device SDK** before building for a real iPhone.
    - Tick **Development Build** to get the home screen's **Levels** button (and logs in Xcode).
    - Leave everything else as it is.
 2. Click **Build** (not *Build And Run*).
-3. In the save dialog, go to the Desktop, click **New Folder**, name it `CargoJam-iOS-Sim`, select it
-   and click **Choose**. Keep it outside the repo, and separate from any phone build folder:
+3. In the save dialog, open the repo's `builds` folder (`~/Desktop/CargoJam/builds`, which git ignores),
+   select `ios-sim` (click **New Folder** to make it the first time) and click **Choose**. Keep it
+   separate from the phone build folder `builds/ios`:
    a Simulator build can't run on a phone and the other way round.
 4. Wait for the build to finish (2–5 minutes). Finder opens the folder; it contains
    `Unity-iPhone.xcodeproj` among other files.
@@ -109,7 +110,7 @@ Logs from the game (`Debug.Log`, errors) appear in Xcode's console at the bottom
 
 ## D. After you change code
 
-1. In Unity, **File → Build Profiles → Build** again and pick the same `CargoJam-iOS-Sim` folder.
+1. In Unity, **File → Build Profiles → Build** again and pick the same `builds/ios-sim` folder.
 2. When asked, choose **Append** (keeps Xcode's settings). Choose **Replace** if a build fails oddly.
 3. In Xcode, press **▶**.
 

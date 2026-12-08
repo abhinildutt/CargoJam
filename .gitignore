@@ -37,3 +37,6 @@ CargoJam/Assets/Screenshots.meta
 
 # Claude Code local state and agent worktrees
 .claude/
+
+# iOS build output (Unity Xcode projects and archives)
+/builds/

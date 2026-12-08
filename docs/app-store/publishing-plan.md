@@ -69,7 +69,8 @@ Xcode do it at the first archive), SKU `cargojam-ios`.
 1. **File → Build Profiles → iOS**. Make sure **Development Build is off**.
 2. **Player Settings → iOS → Other Settings → Target SDK = Device SDK** (not Simulator SDK).
 3. Check the version is 1.0.0. Raise **Build** by one for every upload (1, 2, 3…).
-4. **Build** into a folder outside the repo, e.g. `~/Desktop/CargoJam-iOS-Release`.
+4. **Build** into `builds/ios` at the top of the repo (git ignores it). Choose **Replace** if Unity
+   asks, so nothing from an old build carries over.
 
 ### 4. Archive and upload from Xcode
 
