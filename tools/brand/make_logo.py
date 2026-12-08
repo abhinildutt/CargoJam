@@ -1,4 +1,4 @@
-"""Builds the Cargo Jam "Loaded Truck" logo: the wordmark over a red truck carrying three parcels.
+"""Builds the Dock Dash "Loaded Truck" logo: the wordmark over a red truck carrying three parcels.
 
 Writes outlined SVG masters to docs/brand/ (no font needed to open them) and renders the PNGs
 the game uses with headless Chrome:
@@ -190,7 +190,7 @@ class Type:
 
 def build_lockup(t):
     """Returns (letters svg, road svg, truck svg, viewBox, truck box) in design units, centered on x = 320."""
-    word, w = t.layout("Cargo Jam")
+    word, w = t.layout("Dock Dash")
     x0 = 320 - w / 2
     wb = t.ink_bounds(word, x0, BASELINE)
     half = max(wb[2] - 320, 320 - wb[0], 171) + ROAD_OVERHANG

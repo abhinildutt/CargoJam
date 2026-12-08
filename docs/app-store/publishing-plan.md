@@ -1,4 +1,4 @@
-# Cargo Jam 1.0: publishing plan
+# Dock Dash 1.0: publishing plan
 
 Written 7 Dec 2026 after a test pass on `main` (ad71c3f). The store text is in [listing.md](listing.md).
 
@@ -15,7 +15,7 @@ Written 7 Dec 2026 after a test pass on `main` (ad71c3f). The store text is in [
 | Force quit and relaunch | Progress and coins kept |
 | Errors or exceptions in the device log | None |
 | Store icon 1024 px, no alpha | OK |
-| Info.plist | 1.0.0 (1), iPhone only, portrait only, display name "Cargo Jam" |
+| Info.plist | 1.0.0 (1), iPhone only, portrait only, display name "Dock Dash" |
 | Screenshots | 7 at 1320×2868 and 7 at 1206×2622, no alpha, no dev button showing |
 | Unity cloud services (analytics, crash reporting, ads) | All off, so the "Data Not Collected" label is accurate |
 
@@ -60,7 +60,7 @@ Review answers all change. Ship 1.0 as is, and bring that branch in for 1.1 with
 
 ### 2. Create the app record in App Store Connect
 
-**Apps → + → New App**, filled in from listing.md: name *Cargo Jam: Truck Sort*, bundle ID
+**Apps → + → New App**, filled in from listing.md: name *Dock Dash: Truck Sort Puzzle*, bundle ID
 `com.abhinildutt.cargojam` (register it under Certificates, Identifiers & Profiles first, or let
 Xcode do it at the first archive), SKU `cargojam-ios`.
 

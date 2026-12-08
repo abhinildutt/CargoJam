@@ -1,4 +1,4 @@
-# Cargo Jam: App Store listing (version 1.0.0)
+# Dock Dash: App Store listing (version 1.0.0)
 
 Everything to paste into App Store Connect. The step-by-step plan is in [publishing-plan.md](publishing-plan.md).
 
@@ -7,13 +7,15 @@ Everything to paste into App Store Connect. The step-by-step plan is in [publish
 | Field | Value |
 |---|---|
 | Platform | iOS |
-| Name | Cargo Jam: Truck Sort |
+| Name | Dock Dash: Truck Sort Puzzle |
 | Primary language | English (U.S.) |
 | Bundle ID | com.abhinildutt.cargojam |
 | SKU | cargojam-ios |
 | User access | Full Access |
 
-Backup name if it's refused: `Cargo Jam: Parcel Sort`. The name under the icon on a phone stays "Cargo Jam".
+"Cargo Jam: Truck Sort" was refused as taken, and another puzzle game is already called Cargo Jam, so the game is
+named Dock Dash. The name under the icon on a phone is "Dock Dash". The bundle ID and SKU keep the old project name;
+players never see them.
 
 ## App Information
 
@@ -44,7 +46,7 @@ Tap parcels, fill trucks and keep the yard moving. Plan one move ahead or the do
 **Keywords**
 
 ```
-parcel,sorting,puzzle,logic,delivery,loading,crate,color,match,casual,brain,strategy,relaxing,block
+parcel,sorting,logic,delivery,loading,crate,color,match,casual,brain,strategy,relaxing,block,cargo
 ```
 
 **Description**
@@ -112,7 +114,7 @@ Answer **None** or **No** to every question: violence, sexual content, profanity
 **Notes**
 
 ```
-Cargo Jam is a free offline puzzle game. It has no accounts, ads, in-app purchases or network features.
+Dock Dash is a free offline puzzle game. It has no accounts, ads, in-app purchases or network features.
 
 Tap a parcel that has a clear path to the top of the yard. It loads onto the truck if the colors match, and otherwise waits in the holding dock. Load every parcel to win. Press Play on the title screen, and the first levels teach the rules.
 ```

@@ -6,7 +6,7 @@ namespace CargoJam.Game.UI
 {
     /// <summary>
     /// The launch title, shown once per app launch, built like the title of a top mobile puzzle game:
-    /// the harbor diorama full-bleed behind it with the camera drifting slowly, the Cargo Jam wordmark
+    /// the harbor diorama full-bleed behind it with the camera drifting slowly, the Dock Dash wordmark
     /// bouncing in over a warm glow and turning sunburst, twinkling sparkles, and one big glossy Play
     /// button that pulses and catches a shine every few seconds. It says nothing about levels or
     /// progress. Play hands over to the home screen: <see cref="Leave"/> flings the wordmark up, blows

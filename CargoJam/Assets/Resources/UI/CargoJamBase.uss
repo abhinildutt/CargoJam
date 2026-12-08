@@ -1,4 +1,4 @@
-/* Cargo Jam UI, design v3: tokens, type, buttons and shared widgets.
+/* Dock Dash UI, design v3: tokens, type, buttons and shared widgets.
    Sizes are panel units at the 1080x1920 reference (ScaleWithScreenSize, match 0.5).
    C# mirrors the color tokens in UI/Core/UiPalette.cs; keep the two in step. */
 

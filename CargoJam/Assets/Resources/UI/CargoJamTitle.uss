@@ -1,4 +1,4 @@
-/* Cargo Jam: the launch title (TitleScreen.cs). Loaded after CargoJamScreens.uss. */
+/* Dock Dash: the launch title (TitleScreen.cs). Loaded after CargoJamScreens.uss. */
 
 /* Deep fades behind the wordmark and the Play button, over the full-bleed harbor shot. */
 .cj-title__shade {

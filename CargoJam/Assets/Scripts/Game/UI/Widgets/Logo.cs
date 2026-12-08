@@ -4,7 +4,7 @@ using UnityEngine.UIElements;
 namespace CargoJam.Game.UI
 {
     /// <summary>
-    /// The "Cargo Jam" wordmark for the launch title: the name in white over a road, and a red
+    /// The "Dock Dash" wordmark for the launch title: the name in white over a road, and a red
     /// truck carrying three parcels. Letters and truck are separate images (tools/brand/make_logo.py)
     /// so the truck can drive in. Plays once; no idle motion.
     /// </summary>

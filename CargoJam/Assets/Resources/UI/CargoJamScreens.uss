@@ -1,11 +1,11 @@
-/* Cargo Jam UI, design v3: screens and popups. Tokens live on .cj-root (CargoJamBase.uss). */
+/* Dock Dash UI, design v3: screens and popups. Tokens live on .cj-root (CargoJamBase.uss). */
 
 /* ---- Wordmark (title screen) -------------------------------------------------------------- */
 
-/* Sizes and the truck's spot come from tools/brand/make_logo.py (lockup aspect 1.9373). */
+/* Sizes and the truck's spot come from tools/brand/make_logo.py (lockup aspect 1.9871). */
 .cj-logo {
     width: 640px;
-    height: 330px;
+    height: 322px;
 }
 
 .cj-logo__letters {
@@ -19,10 +19,10 @@
 
 .cj-logo__truck {
     position: absolute;
-    left: 20.31%;
-    top: 46.80%;
-    width: 59.39%;
-    height: 45.89%;
+    left: 21.03%;
+    top: 46.76%;
+    width: 57.94%;
+    height: 45.92%;
     background-image: resource("UI/Brand/WordmarkTruck");
 }
 
